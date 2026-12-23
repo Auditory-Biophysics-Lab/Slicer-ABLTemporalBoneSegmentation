@@ -446,7 +446,7 @@ class ABLTemporalBoneSegmentationModuleWidget(ScriptedLoadableModuleWidget):
         box.addWidget(self.movingSelector)
         box.addWidget(self.movingSaveButton)
         layout.addRow("Moving Volume: ", box)
-        layout.setMargin(10)
+        layout.setContentsMargins(10, 10, 10, 10)
         return section
 
     def build_resample_tools(self):
@@ -455,7 +455,7 @@ class ABLTemporalBoneSegmentationModuleWidget(ScriptedLoadableModuleWidget):
         presets = qt.QWidget()
         layout = qt.QVBoxLayout(presets)
         layout.addWidget(self.resamplePresetBox)
-        layout.setMargin(10)
+        layout.setContentsMargins(10, 10, 10, 10)
         # manual
         manual = qt.QWidget()
         layout = qt.QHBoxLayout(manual)
@@ -486,7 +486,7 @@ class ABLTemporalBoneSegmentationModuleWidget(ScriptedLoadableModuleWidget):
         layout.addWidget(self.resampleInfoLabel)
         layout.addWidget(self.resampleTabBox)
         layout.addLayout(grid)
-        layout.setMargin(10)
+        layout.setContentsMargins(10, 10, 10, 10)
         return section
 
     def build_fiducial_registration(self):
@@ -500,7 +500,7 @@ class ABLTemporalBoneSegmentationModuleWidget(ScriptedLoadableModuleWidget):
         row.addWidget(self.fiducialAtlasOverlay)
         row.addWidget(self.fiducialHardenButton)
         layout.addLayout(row)
-        layout.setMargin(10)
+        layout.setContentsMargins(10, 10, 10, 10)
         return section
 
     def build_rigid_registration(self):
@@ -511,7 +511,7 @@ class ABLTemporalBoneSegmentationModuleWidget(ScriptedLoadableModuleWidget):
         layout.addWidget(self.rigidApplyButton)
         layout.addWidget(self.rigidProgress)
         layout.addWidget(self.rigidCancelButton)
-        layout.setMargin(10)
+        layout.setContentsMargins(10, 10, 10, 10)
         return section
 
     def build_crop_tools(self):
@@ -520,7 +520,7 @@ class ABLTemporalBoneSegmentationModuleWidget(ScriptedLoadableModuleWidget):
         layout.addWidget(qt.QLabel("Select the region of interest and finalize the transform for inference."))
         layout.addWidget(self.cropAcceptButton)
         layout.addWidget(self.cropStartButton)
-        layout.setMargin(10)
+        layout.setContentsMargins(10, 10, 10, 10)
         return section
 
     def build_infer_tools(self):
@@ -552,7 +552,7 @@ class ABLTemporalBoneSegmentationModuleWidget(ScriptedLoadableModuleWidget):
         self.inferRunWidget.visible = False
 
         layout.addWidget(self.inferApplyButton)
-        layout.setMargin(10)
+        layout.setContentsMargins(10, 10, 10, 10)
         self.click_infer_source(0)
 
         return section
