@@ -163,7 +163,7 @@ class IntraSampleRegistrationWidget(ScriptedLoadableModuleWidget):
         layout = qt.QFormLayout()
         layout.addRow("Registration Steps:", self.processTable)
         layout.addWidget(self.processTools)
-        layout.setMargin(10)
+        layout.setContentsMargins(10, 10, 10, 10)
         return layout
 
     def build_volume_pair_table(self):
@@ -179,7 +179,7 @@ class IntraSampleRegistrationWidget(ScriptedLoadableModuleWidget):
         self.volumeTable.connect('itemSelectionChanged()', self.update_selection)
         layout = qt.QVBoxLayout()
         layout.addWidget(self.volumeTable)
-        layout.setMargin(10)
+        layout.setContentsMargins(10, 10, 10, 10)
         return layout
 
     def build_volume_pair_tools(self):
